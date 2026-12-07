@@ -145,15 +145,17 @@ url=URL.create(
 )
 engine=create_engine(url)
 
-try:
-    df.to_sql(
+existing_df=pd.read_sql("select Order_ID from customer_orders",con=engine)
+
+orders=df[~df["Order_ID"].isin(existing_df["Order_ID"])]
+
+if not orders.empty:
+    orders.to_sql(
         name="customer_orders",
         con=engine,
-        if_exists="replace",
+        if_exists="append",
         index=False
     )
-except Exception as e:
-    print(e)
 
 
 print("Original Records:",original_count)
