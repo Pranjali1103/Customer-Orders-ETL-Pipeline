@@ -1,6 +1,19 @@
 create database customer_orders_db
 use customer_orders_db
-DROP TABLE IF EXISTS customer_orders;
+
+create table customer_orders(
+Order_ID varchar(15) primary key,
+Customer_Id varchar(15) not null,
+Customer_Name varchar(30) not null,
+Email varchar(100) not null,
+Order_Date date not null,
+Product_Category varchar(30) not null,
+Quantity int,
+Unit_Price decimal(10,2),
+State varchar(50),
+Order_Amount decimal(12,2),
+Customer_Segment varchar(20)
+);
 
 select * from customer_orders;
 select count(*) from customer_orders;
