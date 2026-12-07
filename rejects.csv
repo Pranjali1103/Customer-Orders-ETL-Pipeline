@@ -1,0 +1,10 @@
+Order_ID,Customer_ID,Customer_Name,Email,Order_Date,Product_Category,Quantity,Unit_Price,State
+ORD1012,C1012,Amanda White,amanda.white@email.com,11/10/2024,Furniture,1,18000,Karnataka
+ORD1003,C1003,David Lee,david.lee@email,3/10/2024,Electronics,3,5000,Tamil Nadu
+ORD1014,C1014,Lisa Harris,,12/5/2024,Books,5,450,Tamil Nadu
+ORD1004,C1004,Sarah Brown,sarah.brown@email.com,2024-14-01,Books,4,500,Delhi
+ORD1005,C1005,Michael Davis,michael.davis@email.com,4/18/2024,,2,1200,Maharashtra
+ORD1006,C1006,Emily Wilson,emily.wilson@email.com,5/3/2024,-,5,800,Karnataka
+ORD1007,C1007,Robert Taylor,robert.taylor@email.com,6/25/2024,Toys,-2,1500,Gujarat
+ORD1008,C1008,Jessica Anderson,jessica.anderson@email.com,7/12/2024,Furniture,2,ABC,Kerala
+ORD1010,C1010,Jennifer Martin,jennifer.martin@email.com,9/8/2024,Books,3,700,
